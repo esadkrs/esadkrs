@@ -295,20 +295,6 @@ mindmap
 
 </details>
 
----
-
-## 📊 GitHub activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=esadkrs&bg_color=101C30&color=54DCEF&line=54DCEF&point=FFFFFF&area=true&area_color=54DCEF&hide_border=true)
-
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=esadkrs&theme=github_dark)
-
-</div>
-
----
-
 <div align="center">
 
 ## 🤝 Let's build what's next
